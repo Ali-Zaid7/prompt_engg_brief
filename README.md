@@ -1,4 +1,4 @@
-### [ *Summary: Prompt Engineering (Pages 1-10)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
+##  [ *Summary: Prompt Engineering (Pages 1-10)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
 
 ## *1. What is Prompt Engineering?*
 *   *A prompt* is the text input you give to a Large Language Model (LLM) to get a specific output. It can be a question, instruction, or the start of a story.
@@ -37,7 +37,7 @@ Once you choose a model (like Gemini), you need to configure how it generates re
 
 ---
 
-### [ *Summary: Prompt Engineering (Pages 11-20)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
+##  [ *Summary: Prompt Engineering (Pages 11-20)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
 
 ## *1. Prompting Techniques: An Overview*
 This section introduces various techniques to get better results from LLMs. The core idea is that clearer prompts and techniques that mimic how LLMs were trained lead to more relevant outputs.
@@ -79,7 +79,7 @@ These are three powerful techniques used to guide the LLM, each with a slightly 
 
 ---
 
-### [ *Summary: Prompt Engineering (Pages 21-30)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
+##  [ *Summary: Prompt Engineering (Pages 21-30)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
 
 ## *1. Role Prompting (Continued)*
 *   This technique involves assigning a specific character or identity to the AI model to shape its responses.
@@ -112,7 +112,7 @@ These are three powerful techniques used to guide the LLM, each with a slightly 
 
 ---
 
-### [ *Summary: Prompt Engineering (Pages 31-40)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
+##  [ *Summary: Prompt Engineering (Pages 31-40)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
 
 ## *1. Self-Consistency*
 *   This technique is an enhancement to Chain of Thought (CoT) designed to overcome the limitation of "greedy decoding" (always taking the most probable next token), which can sometimes lead to incorrect reasoning paths.
@@ -152,7 +152,7 @@ These are three powerful techniques used to guide the LLM, each with a slightly 
 
 ---
 
-### [ *Summary: Prompt Engineering (Pages 41-50)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
+##  [ *Summary: Prompt Engineering (Pages 41-50)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
 
 ## *1. Code Prompting*
 This section focuses on using LLMs like Gemini for programming-related tasks, emphasizing that they are powerful assistants but *must be supervised by a developer.*
@@ -185,7 +185,7 @@ This section focuses on using LLMs like Gemini for programming-related tasks, em
 
 ---
 
-### [ *Summary: Prompt Engineering | Best Practices (Pages 51-60)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
+##  [ *Summary: Prompt Engineering | Best Practices (Pages 51-60)*](https://drive.google.com/file/u/0/d/1AbaBYbEa_EbPelsT40-vj64L-2IwUJHy/view)
 
 This section transitions from techniques to actionable best practices for becoming a proficient prompt engineer.
 
